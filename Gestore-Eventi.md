@@ -1,6 +1,6 @@
 Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal server):
 
-1. ### CATEGORIA del messaggio: Scritta in UpperCamelCase e può essere:
+1. <h4>CATEGORIA</h4> del messaggio: Scritta in UpperCamelCase e può essere:
    * Connessione: Stato di connessione o di disconnessione
    * RichiestaRaspberry: Chiamate dal server al Raspberry (MuoviPezzo, MuoviNavetta, OttieniDati, OttieniPostoNavetta, Reset)
    * RispostaRaspberry: Messaggi inviati dal Raspberry al server (ack, nack, exec, err, ready)
@@ -8,7 +8,7 @@ Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal
 <br>Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
 In futuro la natura del messaggio influenzerà su che file esso andrà scritto.
 
-2. ### MESSAGGIO: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).<br>
+2. <h4>MESSAGGIO</h4>: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).<br>
 <br>Come per la categoria queste sono regole che chi scrive deve rispettare, senza imposizioni da parte del codice.
 
 Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un file di testo (‘registro_attività.txt’) con l'aggiunta della data e dell'orario. All’interno del file i dati sono organizzati nel seguente modo:
