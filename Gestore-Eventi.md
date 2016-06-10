@@ -5,17 +5,18 @@ Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal
    * RichiestaRaspberry: Chiamate dal server al Raspberry (MuoviPezzo, MuoviNavetta, OttieniDati, OttieniPostoNavetta, Reset)
    * RispostaRaspberry: Messaggi inviati dal Raspberry al server (ack, nack, exec, err, ready)
    * Errore: Qualsiasi errore riscontrato nel programma, eccetto quelli di incorretta sintassi
-  </br> Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
+
+Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
 In futuro la natura del messaggio influenzerà su che file esso andrà scritto.
 
 2. MESSAGGIO: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).
 Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un file di testo (‘registro_attività.txt’) con l'aggiunta della data e dell'orario. All’interno del file i dati sono organizzati nel seguente modo:
-Data e orario&#9Categoria&#9Messaggio </br>
+Data e orario   Categoria   Messaggio
 I campi sono separati dal carattere tabulatore.
 Come per la categoria queste sono regole che chi scrive deve rispettare, senza imposizioni da parte del codice.
-</br>
+
 La sintassi dell’emit dell’evento è:
 ee.emit(‘Logga’, categoria, messaggio); //laddove categoria e messaggio sono stringhe.
-</br>
+
 Se il file non è presente esso verrà creato grazie al flag ‘a+’;
 Chi vuole modificare o creare la logica di scrittura dovrà fare riferimento al file 'GestoreEventi', per la scrittura su file multipli sarà necessario modificare la variabile 'fileName' e gestire i conseguenti rischi.
