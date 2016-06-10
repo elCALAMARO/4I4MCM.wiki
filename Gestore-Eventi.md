@@ -5,7 +5,7 @@ Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal
    * RichiestaRaspberry: Chiamate dal server al Raspberry (MuoviPezzo, MuoviNavetta, OttieniDati, OttieniPostoNavetta, Reset)
    * RispostaRaspberry: Messaggi inviati dal Raspberry al server (ack, nack, exec, err, ready)
    * Errore: Qualsiasi errore riscontrato nel programma, eccetto quelli di incorretta sintassi<br>
-Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
+<br>Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
 In futuro la natura del messaggio influenzerà su che file esso andrà scritto.
 
 2. MESSAGGIO: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).
