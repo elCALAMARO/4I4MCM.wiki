@@ -8,11 +8,12 @@ Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal
 <br>Le categorie non sono forzate, nè controllate in alcun modo ma trattate come pure stringhe, così facendo sarà possibile creare nuove categorie col crescere del progetto, senza modificare codice.
 In futuro la natura del messaggio influenzerà su che file esso andrà scritto.
 
-2. MESSAGGIO: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).
-<br>Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un file di testo (‘registro_attività.txt’) con l'aggiunta della data e dell'orario. All’interno del file i dati sono organizzati nel seguente modo:
+2. MESSAGGIO: Informazioni relative ad un evento (nome dell'evento, relativo ID ed eventuali parametri).<br>
+<br>Come per la categoria queste sono regole che chi scrive deve rispettare, senza imposizioni da parte del codice.
+
+Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un file di testo (‘registro_attività.txt’) con l'aggiunta della data e dell'orario. All’interno del file i dati sono organizzati nel seguente modo:
          Data e orario   Categoria   Messaggio
 <br>I campi sono separati dal carattere tabulatore.
-Come per la categoria queste sono regole che chi scrive deve rispettare, senza imposizioni da parte del codice.
 
 La sintassi dell’emit dell’evento è:
 ee.emit(‘Logga’, categoria, messaggio); //laddove categoria e messaggio sono stringhe.
