@@ -12,4 +12,5 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 ## Changelog
 * 1.0-->il server si interfaccia a raspberry, manda una stringa grezza, stampa le risposte.
 * 1.1-->il server interpreta i comandi ricevuti e gestisce gli errori.
-* 1.1-->il server logga ogni sua attività in un file separato
+* 1.2-->il server logga ogni sua attività in un file separato
+* 1.2.1-->ip e porta inseriti manualmente
