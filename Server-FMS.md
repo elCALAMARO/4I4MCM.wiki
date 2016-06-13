@@ -7,4 +7,4 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 
 **InterpretaComandi** serverFMS ne analizza la correttezza e procede a tradurlo in un comando conforme al pacchetto Raspberry, in caso di errore il serverFMS non invia il pacchetto e invita a riprovare.
 
-[Gestore Eventi](https://github.com/elCALAMARO/4I4MCM/wiki/Gestore-Eventi) un logger che attende l'occorrenza di eventi segnalati dal programmatore e scrive su file data, categoria e informazioni dell'evento registrato, VEDI DOC GESTIONEEVENTI.
+**[Gestore Eventi](https://github.com/elCALAMARO/4I4MCM/wiki/Gestore-Eventi)** un logger che attende l'occorrenza di eventi segnalati dal programmatore e scrive su file data, categoria e informazioni dell'evento registrato, VEDI DOC GESTIONEEVENTI.
