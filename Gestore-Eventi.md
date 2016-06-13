@@ -20,11 +20,11 @@ Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un 
 <br>I campi sono separati dal carattere tabulatore.
 
 La sintassi dell’emit dell’evento è:
-ee.emit(‘Logga’, categoria, messaggio); //laddove categoria e messaggio sono stringhe.
+<br>ee.emit(‘Logga’, categoria, messaggio); //laddove categoria e messaggio sono stringhe.
 
 Se il file non è presente esso verrà creato grazie al flag ‘a+’.
 
 Chi vuole modificare o creare la logica di scrittura dovrà fare riferimento al file 'GestoreEventi', per la scrittura su file multipli sarà necessario modificare la variabile 'fileName' e gestire i conseguenti rischi.
 
 Per chiamare Gestore Eventi basta fare:
-require('./GestoreEventi1.2.js');
+<br>require('./GestoreEventi1.2.js');
