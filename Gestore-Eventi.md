@@ -1,9 +1,7 @@
 Il Gestore Eventi è un logger che riceve in ingresso due parametri (inviati dal server):
 
 ## 1. CATEGORIA del messaggio
-   Scritta in UpperCamelCase
-***
- e può essere:
+   Scritta in UpperCamelCase e può essere:
 
    * Connessione: Stato di connessione o di disconnessione
    * RichiestaRaspberry: Chiamate dal server al Raspberry (MuoviPezzo, MuoviNavetta, OttieniDati, OttieniPostoNavetta, Reset)
