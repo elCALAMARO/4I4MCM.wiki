@@ -15,6 +15,7 @@ In futuro la natura del messaggio influenzerà su che file esso andrà scritto.
 
 <br>Come per la categoria queste sono regole che chi scrive deve rispettare, senza imposizioni da parte del codice.
 
+## Scrittura sul file
 Questi dati ricevuti, attraverso l’evento ‘Logga’, verranno scritti in un file di testo (‘registro_attività.txt’) con l'aggiunta della data e dell'orario. All’interno del file i dati sono organizzati nel seguente modo:
          Data e orario   Categoria   Messaggio
 <br>I campi sono separati dal carattere tabulatore.
