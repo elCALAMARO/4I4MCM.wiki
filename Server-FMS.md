@@ -14,3 +14,4 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 * 1.1-->il server interpreta i comandi ricevuti e gestisce gli errori.
 * 1.2-->il server logga ogni sua attività in un file separato
 * 1.2.1-->ip e porta inseriti manualmente
+* 1.2.2-->la connessione con raspberry viene ristabilita automaticamente in caso di crash del secondo
