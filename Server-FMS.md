@@ -2,3 +2,9 @@ Il severFMS al giorno 13/6 è un unico eseguibile JS che al lancio si connette a
 dopo di che prosegue ad attendere comandi da untente console secondo la sintassi abbreviata dei comandi, separata da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE,
 All'invio di una richiesta il server attende una risposta da PI per un periodo di temo di 5 secondi: se non arriva niente il server considera la riochiesta fallita e scaturisce un errore non bloccante;
 se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a console.
+## FUNZIONI INTEGRATE	
+//le funzioni sono correntemente integrate FISICAMENTE nel server, senza nessuna chiamata esterna, ciononostante i file sono presenti separatamente per futuri impieghi.
+
+**InterpretaComandi** serverFMS ne analizza la correttezza e procede a tradurlo in un comando conforme al pacchetto Raspberry, in caso di errore il serverFMS non invia il pacchetto e invita a riprovare.
+
+**GestoreEventi** un logger che attende l'occorrenza di eventi segnalati dal programmatore e scrive su file data, categoria e informazioni dell'evento registrato, VEDI DOC GESTIONEEVENTI.
