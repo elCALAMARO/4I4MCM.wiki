@@ -25,3 +25,6 @@ ee.emit(‘Logga’, categoria, messaggio); //laddove categoria e messaggio sono
 Se il file non è presente esso verrà creato grazie al flag ‘a+’.
 
 Chi vuole modificare o creare la logica di scrittura dovrà fare riferimento al file 'GestoreEventi', per la scrittura su file multipli sarà necessario modificare la variabile 'fileName' e gestire i conseguenti rischi.
+
+Per chiamare Gestore Eventi basta fare:
+require('./GestoreEventi1.2.js');
