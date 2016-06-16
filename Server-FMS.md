@@ -16,3 +16,4 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 * 1.2.1-->ip e porta inseriti manualmente.
 * 1.2.2-->la connessione con raspberry viene ristabilita automaticamente in caso di crash del secondo.
 * 1.2.3-->ip e porta inseriti da file config.
+* 1.2.4-->il client considera timeout su ogni fase di ritorno del pacchetto(ACK,EXEC,READY).
