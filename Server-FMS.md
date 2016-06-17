@@ -14,7 +14,8 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 * la linea porta sarà uguale a: "PORTA=[porta]"laddove [porta] è un Integer;
 * I Commenti saranno inziati da '#' e non considerati, per scopi di documentazione;
 * Le linee dalla sintassi sbagliata non saranno considerate dal sistema;
-le linee non di commento NON CONTENGONO SPAZI .
+
+le linee non di commento NON CONTENGONO SPAZI.
 ***
 
 
