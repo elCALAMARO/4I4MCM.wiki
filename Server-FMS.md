@@ -9,6 +9,15 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 
 **[Gestore Eventi](https://github.com/elCALAMARO/4I4MCM/wiki/Gestore-Eventi)** un logger che attende l'occorrenza di eventi segnalati dal programmatore e scrive su file data, categoria e informazioni dell'evento registrato, VEDI DOC GESTIONEEVENTI.
 
+**File di configurazione** un file di testo chiamato "ipporta.txt" organizzato su più linee dall'ordine irrilevante, su cui:
+*La linea ip sarà uguale a: "IP=[ip]"; laddove [ip] è lo standard ipv4 separato da punti;
+*la linea porta sarà uguale a: "PORTA=[porta]"laddove [porta] è un Integer;
+*I Commenti saranno inziati da '#' e non considerati, per scopi di documentazione;
+*Le linee dalla sintassi sbagliata non saranno considerate dal sistema;
+le linee non di commento NON CONTENGONO SPAZI .
+***
+
+
 ## Changelog
 * 1.0-->il server si interfaccia a raspberry, manda una stringa grezza, stampa le risposte.
 * 1.1-->il server interpreta i comandi ricevuti e gestisce gli errori.
