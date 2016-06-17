@@ -1,4 +1,4 @@
-Il severFMS al giorno 13/6 è un unico eseguibile JS che al lancio si connette ad un ip e porta inseriti da utente che rappresentano il server Raspberry;
+Il severFMS al giorno 17/6 è un unico eseguibile JS che al lancio si connette ad un ip e porta inseriti da file di config che rappresentano il server Raspberry;
 dopo di che prosegue ad attendere comandi da utente console secondo la sintassi abbreviata dei comandi, separata da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE,
 All'invio di una richiesta il server attende una risposta da PI per un periodo di temo di 5 secondi: se non arriva niente il server considera la riochiesta fallita e scaturisce un errore non bloccante;
 se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a console.
@@ -17,3 +17,4 @@ se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a con
 * 1.2.2-->la connessione con raspberry viene ristabilita automaticamente in caso di crash del secondo.
 * 1.2.3-->ip e porta inseriti da file config.
 * 1.2.4-->il client considera timeout su ogni fase di ritorno del pacchetto(ACK,EXEC,READY).
+* 1.2.5-->il file di configurazione ora supporta il multilinea e ignora i commenti con il carattere '#' ad inizio linea.
