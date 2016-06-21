@@ -18,4 +18,8 @@ sudo java -jar RPIServer.jar -debug
 * Eseguire tramite cmd spostandosi nella sua directory e digitare nodemon[server]
 * Seguire istruzioni del prompt
 
+## Database
+
+*
+
 
