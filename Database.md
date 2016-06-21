@@ -3,6 +3,12 @@ I database sono collezioni di dati, tra loro correlati, utilizzati per rappresen
 *La tabella è la struttura dati fondamentale di un
 database relazionale.Con essesi rappresentano le entità e le
 relazioni dello schema concettuale. 
+*E’ composta da record e da campi
+
+
+
+
+
  * creare DB
  * implementare query
  * implementare, modificare,inserire documenti
