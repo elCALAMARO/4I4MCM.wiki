@@ -9,6 +9,7 @@ I database sono collezioni di dati, tra loro correlati, utilizzati per rappresen
 database relazionale.Con essesi rappresentano le entità e le
 relazioni dello schema concettuale. 
 * E’ composta da record e da campi
+* Inseriti i dati forniti
 
 
 
