@@ -1,1 +1,3 @@
-https://github.com/elCALAMARO/4I4MCM/wiki/_new
+-creare DB
+-implementare query
+-implementare, modificare,inserire
