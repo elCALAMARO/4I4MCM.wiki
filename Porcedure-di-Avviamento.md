@@ -12,8 +12,10 @@ sudo java -jar RPIServer.jar -debug
 
 ## Server FMS
 
-* Andare nella cartella dell'eseguibile
-* Creare se necessario creare il file ipporta.txt e riempirlo opportunamente
-* con cmd spostarsi nella directory e digitare <node [nomefile]>
+* Andare nella cartella del file Server js l'ultima versione
+* Creare se necessario il file ipporta.txt e riempirlo opportunamente oppure controllare la sua veridicità
+* Riportare il file server dell'ultima versione in locale
+* Eseguire tramite cmd spostandosi nella sua directory e digitare nodemon[server]
+* Seguire istruzioni del prompt
 
 
