@@ -1,5 +1,4 @@
 
-* 1 creare DB
 * 2 implementare query
 * 3 implementare, modificare,inserire documenti
 
