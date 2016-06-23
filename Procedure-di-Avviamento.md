@@ -20,6 +20,11 @@ sudo java -jar RPIServer.jar -debug
 
 ## Database
 
+*pacchetti installati nel ServerFMS: - express
+                                     - body-parser
+                                     - inquirer
+                                     - mongoose
+                                     - requestify
 *
 
 
