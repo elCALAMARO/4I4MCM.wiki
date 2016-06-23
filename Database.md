@@ -11,6 +11,7 @@ Il database fornirà al banco tutte le informazioni necessarie per portarlo a co
 
 ### Creazione del database 
 * Inserimento dei dati forniti
+
  Il database è stato creato secondo le specifiche utilizzando RoboMongo come test.
 Le Query al database sono state create in modo tale da aiutare alla costruzione della web app; sono state utilizzate post, put , get, delete.
 Le chiamate sono state testate sia per ogni collezione che per ogni documeno.
