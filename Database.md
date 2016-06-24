@@ -6,13 +6,13 @@ I dati sono stati creati secondo le specifiche.
 Il database fornirà al banco tutte le informazioni necessarie per portarlo a conoscenza dei vari pezzi.
 
 ### Creazione del database 
-* Inserimento dei dati forniti
 
 * Il database è stato creato secondo le specifiche utilizzando RoboMongo come test.
   Le Query al database sono state create in modo tale da aiutare alla costruzione della web app; sono state utilizzate     post, put , get, delete.
 * Le chiamate sono state testate sia per ogni collezione che per ogni documento.
 
 ### Connessione all'API
+
 * Per creare l'API per la web app sono stati utilizzati il pacchetto [express.js](http://expressjs.com/it/) per le route di connessione e il pacchetto [mongoose.js](http://mongoosejs.com/) per le Query al Database.
 * Le connessioni interne alla API sono state effettuate con [requestify.js](http://ranm8.github.io/requestify/)
 
