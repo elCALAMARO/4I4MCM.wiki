@@ -20,8 +20,8 @@ sudo java -jar RPIServer.jar -debug
 
 ## Database
 
-*Il Database si trova su un server fornitoci da MCM per questo scopo. 
-*Per connettersi ad esso l'IP è 128.1.164.7 e la porta è la 27017. 
-*Dovrebbe essere sempre attivo. Se così non fosse chiedere a chi di dovere di accenderlo.
+* Il Database si trova su un server fornitoci da MCM per questo scopo. 
+* Per connettersi ad esso l'IP è 128.1.164.7 e la porta è la 27017. 
+* Dovrebbe essere sempre attivo. Se così non fosse chiedere a chi di dovere di accenderlo.
 
 
