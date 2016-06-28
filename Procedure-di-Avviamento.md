@@ -1,6 +1,6 @@
 ## Raspberry
 
-* Andare in rete ed eseguire \\stage3\Software\putty\putty.exe
+* Andare in rete ed eseguire \\\stage3\Software\putty\putty.exe
 
 * Accedere con  
 user: pi  
