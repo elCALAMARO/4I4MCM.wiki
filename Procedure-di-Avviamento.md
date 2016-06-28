@@ -7,19 +7,19 @@ user: pi
 pass: pippo4520
 
 * Eseguire il comando:  
-cd NetBeansProjects/RaspiFMS/dist  
+cd RPiServer 
 _(premere TAB per l'autocompletamento)_
 
 
 * Eseguire il comando:  
-sudo java -jar RaspiFMS.jar -debug
+sudo java -jar RPiServer.jar -debug
 
 ## Server FMS
 
-* Andare nella cartella del file Server js l'ultima versione
+* Andare nella cartella dell'ultima versione del file Server.js 
 * Creare se necessario il file ipporta.txt e riempirlo opportunamente oppure controllare la sua veridicità
 * Riportare il file server dell'ultima versione in locale
-* Eseguire tramite cmd spostandosi nella sua directory e digitare nodemon[server]
+* Eseguire tramite cmd spostandosi nella sua directory e digitare nodemon
 * Seguire istruzioni del prompt
 
 ## Database
