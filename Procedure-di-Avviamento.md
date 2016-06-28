@@ -1,14 +1,18 @@
 ## Raspberry
 
-* Andare in rete ed eseguire //stage3/Software/putty/putty.exe
+* Andare in rete ed eseguire \\stage3\Software\putty\putty.exe
 
-* Accedere con
-user: pi
+* Accedere con  
+user: pi  
 pass: pippo4520
 
-* Eseguire i comadi
-cd RPIServer
-sudo java -jar RPIServer.jar -debug
+* Eseguire il comando:  
+cd NetBeansProjects/RaspiFMS/dist  
+_(premere TAB per l'autocompletamento)_
+
+
+* Eseguire il comando:  
+sudo java -jar RaspiFMS.jar -debug
 
 ## Server FMS
 
