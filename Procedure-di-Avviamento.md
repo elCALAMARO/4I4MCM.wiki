@@ -17,7 +17,7 @@ sudo java -jar RPiServer.jar -debug
 ## Server FMS
 
 * Andare nella cartella dell'ultima versione del file Server.js 
-* Creare se necessario il file ipporta.txt e riempirlo opportunamente oppure controllare la sua veridicità
+* Creare se necessario il file config.txt e riempirlo opportunamente oppure controllare la sua veridicità
 * Riportare il file server dell'ultima versione in locale
 * Eseguire tramite cmd spostandosi nella sua directory e digitare [nodemon](http://nodemon.io/), uno spazio e app.js
 * Selezionare le operazioni desiderate dall'interfaccia
