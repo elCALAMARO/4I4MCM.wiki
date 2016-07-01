@@ -9,9 +9,12 @@ Le funzioni sono correntemente integrate FISICAMENTE nel server, senza nessuna c
 
 **[Gestore Eventi](https://github.com/elCALAMARO/4I4MCM/wiki/Gestore-Eventi)** un logger che attende l'occorrenza di eventi segnalati dal programmatore e scrive su file data, categoria e informazioni dell'evento registrato, VEDI DOC GESTIONEEVENTI.
 
-**File di configurazione** un file di testo chiamato "ipporta.txt" organizzato su più linee dall'ordine irrilevante, su cui:
-* La linea ip sarà uguale a: "IP=[ip]"; laddove [ip] è lo standard ipv4 separato da punti;
-* la linea porta sarà uguale a: "PORTA=[porta]"laddove [porta] è un Integer;
+**File di configurazione** un file di testo chiamato "config.txt" organizzato su più linee dall'ordine irrilevante, su cui:
+* La linea che indica l'indirizzo ip sarà uguale a: "IP_SERVER=[ip]" laddove [ip] è lo standard ipv4 separato da punti;
+* la linea che indica la porta sarà uguale a: "PORTA_SERVER=[porta]" laddove [porta] è un Integer;
+* La linea che indica l'indirizzo ip del DB sarà uguale a: "IP_DB=[ip]" laddove [ip] è lo standard ipv4 separato da punti;
+* la linea che indica la porta del DB sarà uguale a: "PORTA_DB=[porta]" laddove [porta] è un Integer;
+* la linea che indica la porta dell'API sarà uguale a: "PORTA_API=[porta]" laddove [porta] è un Integer;
 * I Commenti saranno inziati da '#' e non considerati, per scopi di documentazione;
 * Le linee dalla sintassi sbagliata non saranno considerate dal sistema;
 
