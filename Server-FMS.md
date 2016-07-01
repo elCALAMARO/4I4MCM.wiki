@@ -28,3 +28,5 @@ le linee non di commento NON CONTENGONO SPAZI.
 * 1.2.3-->ip e porta inseriti da file config.
 * 1.2.4-->il client considera timeout su ogni fase di ritorno del pacchetto(ACK,EXEC,READY).
 * 1.2.5-->il file di configurazione ora supporta il multilinea e ignora i commenti con il carattere '#' ad inizio linea.
+* 1.3 --> L'interfaccia è stata migliorata, è stata aggiunta l'API al database ed è stato implementato un ciclo minimo di prova
+* 1.3.1 --> Ulteriori migliorie all'interfaccia, modifiche al logger e al file di configurazione
