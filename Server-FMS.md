@@ -3,7 +3,7 @@ dopo di che prosegue ad attendere comandi da utente console secondo la sintassi 
 All'invio di una richiesta il server attende una risposta da PI per diversi intervalli di tempo basati sullo stato del pacchetto: se non arriva niente il server considera la richiesta fallita e scaturisce un errore non bloccante;
 se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a console.
 ## FUNZIONI INTEGRATE	
-//le funzioni sono correntemente integrate FISICAMENTE nel server, senza nessuna chiamata esterna, ciononostante i file sono presenti separatamente per futuri impieghi.
+Le funzioni sono correntemente integrate FISICAMENTE nel server, senza nessuna chiamata esterna, ciononostante i file sono presenti separatamente per futuri impieghi.
 
 **InterpretaComandi** serverFMS ne analizza la correttezza e procede a tradurlo in un comando conforme al pacchetto Raspberry, in caso di errore il serverFMS non invia il pacchetto e invita a riprovare.
 
