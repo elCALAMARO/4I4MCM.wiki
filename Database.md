@@ -15,7 +15,7 @@ Il database fornirà al banco tutte le informazioni necessarie per portarlo a co
 
 * Per creare l'API per la web app sono stati utilizzati il pacchetto [express.js](http://expressjs.com/it/) per le route di connessione e il pacchetto [mongoose.js](http://mongoosejs.com/) per le Query al Database.
 * Le connessioni interne alla API sono state effettuate con [requestify.js](http://ranm8.github.io/requestify/)
-
+* Per connettersi è necessario indicare IP_DB, PORTA_DB, PORTA_API nel file config.txt
 
 
 
