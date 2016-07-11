@@ -37,7 +37,7 @@ le linee non di commento NON CONTENGONO SPAZI.
 --Il menu dell'interfaccia è ora utilizzabile solo dopo l'arrivo di un pacchetto READY.  
 --Modifica funzione modifica_database in modo che accetti i parametri url e put, in modo che sia richiamabile                                     per fare aggiornamenti di pezzi o posti.
 --Il database ora viene aggiornato soltanto dopo l'arrivo del relativo exec.  
---Il cicloNominale1 è ora completamente funzionante, la gestione degli errori dipende tuttavia dalle implementazioni  /tiniziali delle API e dei comandi.  
+--Il cicloNominale1 è ora completamente funzionante, la gestione degli errori dipende tuttavia dalle implementazioni  iniziali delle API e dei comandi.  
 --Corretto orario scritto nel file di log (adesso mostra l'ora locale).  
 --Aggiunte alcune voci nel menu per tornare indietro da diverse sottosezioni.  
 * 1.3.5 --> Integrato codice macchina a stati con modulo separato (Automa_Modulo). 
