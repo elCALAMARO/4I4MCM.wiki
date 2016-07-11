@@ -1,4 +1,3 @@
-**Stati:**
 Il nostro automa può trovarsi in 5 differenti stati:
 * **S0** = Ready
 * **S1** = Wait Ack
