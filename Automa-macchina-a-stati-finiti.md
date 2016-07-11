@@ -1,4 +1,5 @@
-Questo automa si basa sulla Macchina di Mealy, la sua realizzazione fisica consiste in una rete per il calcolo delle uscite e dello stato futuro a partire da ingressi (I) e stato presente (S).
+Questo automa si basa sulla Macchina di Mealy, la sua realizzazione fisica consiste in una rete per il calcolo delle uscite e dello stato futuro a partire da ingressi (I) e stato presente (S). Per ogni stato si descrivono le
+TRANSIZIONI da e per esso, si indicano gli INGRESSI del circuito e si indicano le USCITE del circuito.
 
 Il nostro automa può trovarsi in 5 differenti stati:
 * **S0** = Ready
