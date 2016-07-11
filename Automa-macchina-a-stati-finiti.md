@@ -22,4 +22,4 @@ Gli output possiblili sono solo 2:
 * **RN** = Richiesta negata
 
 
-Il Diagramma vs1.5 è stato creato su draw.io
+Il Diagramma vs1.5 è stato creato su draw.io e spiega il funzionamento di questo automa.
