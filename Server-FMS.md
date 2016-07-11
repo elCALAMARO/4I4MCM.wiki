@@ -1,5 +1,5 @@
-Il severFMS al giorno 17/6 è un unico eseguibile JS che al lancio si connette ad un ip e porta inseriti da file di config che rappresentano il server Raspberry;
-dopo di che prosegue ad attendere comandi da utente console secondo la sintassi abbreviata dei comandi, separata da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE,
+Il severFMS al giorno 11/07 sono due moduli JS, di cui uno si occupa di gestire gli stati della macchina, che al lancio si connettono ad un ip e porta inseriti da file di config che rappresentano il server Raspberry;
+Dopo di che prosegue ad attendere comandi da utente console secondo la sintassi abbreviata dei comandi, separata da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE.
 All'invio di una richiesta il server attende una risposta da PI per diversi intervalli di tempo basati sullo stato del pacchetto: se non arriva niente il server considera la richiesta fallita e scaturisce un errore non bloccante;
 se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a console.
 ## FUNZIONI INTEGRATE	
