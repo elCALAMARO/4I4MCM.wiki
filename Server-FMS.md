@@ -42,4 +42,4 @@ le linee non di commento NON CONTENGONO SPAZI.
 -- Aggiunte alcune voci nel menu per tornare indietro da diverse sottosezioni.  
 * 1.3.5 --> Integrato codice macchina a stati con modulo separato (Automa_Modulo). 
 * 1.3.6 --> -- Separati comandi navetta in un modulo separato (Modulo_Comandi)
- -- L'automa è ora gestito e richiamato solo da Modulo_Comandi
+-- L'automa è ora gestito e richiamato solo da Modulo_Comandi
