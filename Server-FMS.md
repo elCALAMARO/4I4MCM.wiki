@@ -47,6 +47,6 @@ le linee non di commento NON CONTENGONO SPAZI.
  * Implementato il comando OttieniDati nel Modulo_Comandi                                 
  * Ora salva i dati ricevuti dal codice QR nel database. 
 * 1.3.8 --> 
- * Implementato il modulo Ciclo_Controllo contenente il ciclo con il comportamento finale della macchina; sono presenti ancora alcuni problemi descritti nel file con i risultati dei test di ServerFMS v 1.3.8
+ * Implementato il modulo Ciclo_Controllo contenente il ciclo con il comportamento finale della macchina; sono presenti ancora alcuni problemi descritti nel file con i risultati dei test di ServerFMS v1.3.8
  
 
