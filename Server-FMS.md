@@ -33,16 +33,19 @@ le linee non di commento NON CONTENGONO SPAZI.
 * 1.2.5 --> Il file di configurazione ora supporta il multilinea e ignora i commenti con il carattere '#' ad inizio linea.
 * 1.3 --> L'interfaccia è stata migliorata, è stata aggiunta l'API al database ed è stato implementato un ciclo minimo di prova
 * 1.3.1 --> Ulteriori migliorie all'interfaccia, modifiche al logger e al file di configurazione. Ora il client non permette più di una connessione dallo stesso client e i comandi restituiscono dei valori.
-* 1.3.4 --> -- Pulizia interfaccia (rimozione console.log() inutili).  
--- Il menu dell'interfaccia è ora utilizzabile solo dopo l'arrivo di un pacchetto READY.  
--- Modifica funzione modifica_database in modo che accetti i parametri url e put, in modo che sia richiamabile                                     per fare aggiornamenti di pezzi o posti.  
--- Il database ora viene aggiornato soltanto dopo l'arrivo del relativo exec.  
--- Il cicloNominale1 è ora completamente funzionante, la gestione degli errori dipende tuttavia dalle implementazioni  iniziali delle API e dei comandi.  
--- Corretto orario scritto nel file di log (adesso mostra l'ora locale).  
--- Aggiunte alcune voci nel menu per tornare indietro da diverse sottosezioni.  
+* 1.3.4 --> 
+ * Pulizia interfaccia (rimozione console.log() inutili).  
+ * Il menu dell'interfaccia è ora utilizzabile solo dopo l'arrivo di un pacchetto READY.  
+ * Modifica funzione modifica_database in modo che accetti i parametri url e put, in modo che sia richiamabile                                     per fare aggiornamenti di pezzi o posti.  
+ * Il database ora viene aggiornato soltanto dopo l'arrivo del relativo exec.  
+ * Il cicloNominale1 è ora completamente funzionante, la gestione degli errori dipende tuttavia dalle implementazioni  iniziali delle API e dei comandi.  
+ * Corretto orario scritto nel file di log (adesso mostra l'ora locale).  
+ * Aggiunte alcune voci nel menu per tornare indietro da diverse sottosezioni.  
 * 1.3.5 --> Integrato codice macchina a stati con modulo separato (Automa_Modulo). 
-* 1.3.6 --> -- Separati comandi navetta in un modulo separato (Modulo_Comandi)                                 
--- L'automa è ora gestito e richiamato solo da Modulo_Comandi
-* 1.3.7 --> -- Implementato il comando OttieniDati nel Modulo_Comandi                                 
--- Ora salva i dati ricevuti dal codice QR nel database. 
+* 1.3.6 --> 
+ * Separati comandi navetta in un modulo separato (Modulo_Comandi)                                 
+ * L'automa è ora gestito e richiamato solo da Modulo_Comandi
+* 1.3.7 --> 
+ * Implementato il comando OttieniDati nel Modulo_Comandi                                 
+ * Ora salva i dati ricevuti dal codice QR nel database. 
 
