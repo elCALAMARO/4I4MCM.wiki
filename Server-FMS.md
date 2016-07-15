@@ -1,9 +1,7 @@
-Il severFMS al giorno 11/07 sono due moduli JS, di cui uno si occupa di gestire gli stati della macchina, che al lancio si connettono ad un ip e porta inseriti da file di config che rappresentano il server Raspberry;
-Dopo di che prosegue ad attendere comandi da utente console secondo la sintassi abbreviata dei comandi, separata da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE.
+Il severFMS al giorno 15/07 sono quattro moduli JS, di cui uno si occupa di gestire gli stati della macchina, uno i comandi della navetta ed uno contiene il ciclo di controllo, che al lancio si connettono ad un ip e porta inseriti da file di config che rappresentano il server Raspberry;
+Dopo di che prosegue ad attendere l'avvio del ciclo presente sotto la voce "Default" dell'interfaccia oppure i comandi da console inviati dall'utente secondo la sintassi abbreviata, con i parametri separati da virgole come da specifica (es. "MP,5,7"), i comandi sono CASE UNSENSITIVE.
 All'invio di una richiesta il server attende una risposta da PI per diversi intervalli di tempo basati sullo stato del pacchetto: se non arriva niente il server considera la richiesta fallita e scaturisce un errore non bloccante;
 se invece il pacchetto risposta arriva il severFMS lo analizza e lo stampa a console.
-## FUNZIONI INTEGRATE	
-Le funzioni sono correntemente integrate FISICAMENTE nel server, senza nessuna chiamata esterna, ciononostante i file sono presenti separatamente per futuri impieghi.
 
 **InterpretaComandi** serverFMS ne analizza la correttezza e procede a tradurlo in un comando conforme al pacchetto Raspberry, in caso di errore il serverFMS non invia il pacchetto e invita a riprovare.
 
@@ -48,4 +46,7 @@ le linee non di commento NON CONTENGONO SPAZI.
 * 1.3.7 --> 
  * Implementato il comando OttieniDati nel Modulo_Comandi                                 
  * Ora salva i dati ricevuti dal codice QR nel database. 
+* 1.3.8 --> 
+ * Implementato il modulo Ciclo_Controllo contenente il ciclo con il comportamento finale della macchina; sono presenti ancora alcuni problemi descritti nel file con i risultati dei test del 15/07
+ 
 
