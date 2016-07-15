@@ -20,6 +20,6 @@ Il database fornirà al banco tutte le informazioni necessarie per portarlo a co
 
 >Il Database è stato caricato su DropBox nella cartella DB.
 
-
+>_V è un campo che il DB crea in automatico, ma non viene utilizzato
 
  
