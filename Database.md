@@ -17,9 +17,9 @@ Il database fornirà al banco tutte le informazioni necessarie per portarlo a co
 * Le connessioni interne alla API sono state effettuate con [requestify.js](http://ranm8.github.io/requestify/)
 * Per connettersi è necessario indicare IP_DB, PORTA_DB, PORTA_API nel file config.txt
 
+>_V è un campo che il DB crea in automatico, ma non viene utilizzato
 
 >Il Database è stato caricato su DropBox nella cartella DB.
 
->_V è un campo che il DB crea in automatico, ma non viene utilizzato
 
  
